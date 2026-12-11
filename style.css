@@ -1,11 +1,12 @@
 body{
     font-family:Verdana, 'Geneva', Tahoma, sans-serif;
+    justify-content: center;
 }
 div.card{
     width: fit-content;
     padding: 10%, 5%;
     background-color: #dddddd;
-    border: 3% solid #185228;
+    border: 20px solid #185228;
 }
 h2.label{
     font-weight: bold;
@@ -14,13 +15,14 @@ h2.label{
 }
 table.score{
     border: 2px solid black;
+    empty-cells: show;
 }
 th{
     font-weight: bold;
-    width: 15px;
-    height: 10px;
 }
 dth td{
     border: 2px solid black;
     justify-content: center;
+    min-width: 15px;
+    min-height: 10px;
 }
