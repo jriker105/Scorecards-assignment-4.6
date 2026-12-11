@@ -16,11 +16,12 @@ h2.label{
 table.score{
     border: 2px solid black;
     empty-cells: show;
+    border-collapse: collapse;
 }
 th{
     font-weight: bold;
 }
-dth td{
+th td{
     border: 2px solid black;
     justify-content: center;
     min-width: 15px;
