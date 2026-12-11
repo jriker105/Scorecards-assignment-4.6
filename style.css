@@ -17,4 +17,6 @@ table.score{
 }
 th{
     font-weight: bold;
+    width: 15px;
+    height: 10px;
 }
