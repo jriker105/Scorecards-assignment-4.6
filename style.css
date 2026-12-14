@@ -26,4 +26,5 @@ th td{
     justify-content: center;
     min-width: 15px;
     min-height: 10px;
+    empty-cells: show;
 }
