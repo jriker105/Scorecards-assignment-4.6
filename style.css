@@ -7,7 +7,7 @@ div.card{
     max-width: fit-content;
     min-height: fit-content;
     max-height: fit-content;
-    padding: 5% 2.5%;
+    padding: 2.5% 2.5%;
     background-color: #dddddd;
     border: 20px solid #185228;
 }
