@@ -16,16 +16,16 @@ h2.label{
 }
 table.score{
     border: 2px solid black;
-    empty-cells: show;
     border-collapse: collapse;
 }
 th{
     font-weight: bold;
 }
 th td{
-    border: 2px solid rgb(0, 0, 0);
+    border: 2px solid black;
+    border-collapse: collapse;
     justify-content: center;
-    width: 15px;
-    height: 10px;
+    width: 30px;
+    height: 15px;
     empty-cells: show;
 }
