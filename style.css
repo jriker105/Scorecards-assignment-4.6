@@ -30,6 +30,6 @@ th, td{
     width: 30px;
     height: 15px;
 }
-td, th:nth-of-type(n/2){
+td:nth-of-type(0.5n), th:nth-of-type(0.5n){
     background-color:#bdbdbd;
 }
