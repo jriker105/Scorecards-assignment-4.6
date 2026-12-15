@@ -30,6 +30,6 @@ th, td{
     width: 30px;
     height: 15px;
 }
-td:nth-of-type(odd), th:nth-of-type(even){
+tr:is(th,td):nth-child(odd){
     background-color:#bdbdbd;
 }
