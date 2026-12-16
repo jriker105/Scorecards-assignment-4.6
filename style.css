@@ -30,6 +30,6 @@ th, td{
     width: 30px;
     height: 15px;
 }
-tr:is(th,td):nth-child(odd){
+tr :is(th,td):nth-child(odd){
     background-color:#bdbdbd;
 }
